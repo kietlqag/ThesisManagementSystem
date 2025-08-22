@@ -1,0 +1,13 @@
+D:\Secret\PRPR\ControlLibrary\bin\Debug\ControlLibrary.dll
+D:\Secret\PRPR\ControlLibrary\bin\Debug\ControlLibrary.pdb
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.csproj.AssemblyReference.cache
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.CustomTextbox.resources
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.csproj.GenerateResource.cache
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.csproj.CoreCompileInputs.cache
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.dll
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.pdb
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.CustomButton.resources
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.UCDeTai.resources
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.Properties.Resources.resources
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.UCsinhviendangky.resources
+D:\Secret\PRPR\ControlLibrary\obj\Debug\ControlLibrary.UCTienDo.resources
